@@ -1,0 +1,32 @@
+I'll create an Emacs Lisp utility that renames your news clippings to a cleaner format. We can do this entirely in Elisp without needing Python or Ollama.
+
+Let me create a function that:
+1. Extracts the date from the filename
+2. Creates a URL-friendly slug from the title
+3. Renames the fileNow let me create a sample test to show you how it works with your actual filenames:Let me create a standalone test script instead:Perfect! Now let me create a README for you:Perfect! I've created a complete Emacs Lisp utility for you. Here's what you get:
+
+## Key Features
+
+1. **Pure Elisp** - No Python or Ollama needed! The code handles everything natively in Emacs.
+
+2. **Two main functions**:
+   - `my/dired-rename-news-clippings` - Actually renames the marked files
+   - `my/dired-preview-rename-news-clippings` - Shows what will happen without changing anything
+
+3. **Smart slug generation**:
+   - Extracts dates from `(M_D_YYYY ...)` format → `YYYYMMDD`
+   - Converts titles to clean, lowercase, hyphenated slugs
+   - Handles Unicode characters (like ％, ：, ？, ｜)
+   - Limits length to 80 characters for manageability
+
+4. **Safe operation**:
+   - Checks for existing files before renaming
+   - Reports errors without stopping the batch
+   - Works on marked files or file at point
+
+As you can see from the test output, your example file would become:
+```
+20260103-woman-dies-in-suspected-mountain-lion-attack-colorados-first-deadly-encounter-si.html
+```
+
+Just load the `.el` file in your Emacs config and you're ready to go! The README has full installation and usage instructions.
